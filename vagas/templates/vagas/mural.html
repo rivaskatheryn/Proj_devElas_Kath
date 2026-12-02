@@ -106,7 +106,11 @@
 
                 </p> 
 
-                <p class="small text-muted mb-1">{{ vaga.skills|join:" · " }}</p> 
+                <p class="small text-muted mb-1"> 
+
+                  {{ vaga.lista_de_skills|join:" · " }} 
+
+                </p> 
 
                 {% if vaga.aberta %} 
 
