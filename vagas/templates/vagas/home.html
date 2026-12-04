@@ -14,7 +14,7 @@
 
       <h1 class="display-4 fw-bold text-develas">DevElas</h1> 
 
-      <p class="lead">Conectando mulheres às melhores oportunidades em tecnologia.</p>
+      <p class="lead">Vagas de tecnologia feitas para mulheres.</p> 
 
       <p class="text-muted">{{ total }} vagas abertas agora no mural.</p> 
 
@@ -44,13 +44,11 @@
 
           <div class="card-body"> 
 
-            <h3 class="h5 text-develas">Sua carreira, suas escolhas</h3> 
+            <h3 class="h5 text-develas">Vagas reunidas</h3> 
 
             <p class="card-text"> 
-               Explore oportunidades remotas, híbridas ou presenciais e escolha o caminho ideal para você.
 
-
-              
+              Nada de vaga perdida no meio das mensagens: tudo num mural só. 
 
             </p> 
 
@@ -66,11 +64,11 @@
 
           <div class="card-body"> 
 
-            <h3 class="h5 text-develas">Oportunidades para crescer</h3> 
+            <h3 class="h5 text-develas">Filtro na hora</h3> 
 
             <p class="card-text"> 
 
-              Encontre vagas na tecnologia que combinam com seu perfil e seus objetivos profissionais.
+              Área, nível e modalidade: combine os filtros e ache a sua vaga. 
 
             </p> 
 
@@ -86,11 +84,11 @@
 
           <div class="card-body"> 
 
-            <h3 class="h5 text-develas">Tecnologia com propósito</h3> 
+            <h3 class="h5 text-develas">Feita por mulheres</h3> 
 
             <p class="card-text"> 
 
-              Um espaço criado para conectar mulheres, compartilhar oportunidades e transformar carreiras. 
+              Uma plataforma criada por quem também está entrando na tecnologia. 
 
             </p> 
 
@@ -103,5 +101,31 @@
     </div> 
 
   </section> 
+
+ 
+
+  {% if destaques %} 
+
+    <section class="container pb-5"> 
+
+      <h2 class="h4 mb-4 text-center text-md-start">Fecham em breve</h2> 
+
+      <div class="row row-cols-1 row-cols-md-3 g-4"> 
+
+        {% for vaga in destaques %} 
+
+          <div class="col"> 
+
+            {% include "vagas/partials/card_vaga.html" %} 
+
+          </div> 
+
+        {% endfor %} 
+
+      </div> 
+
+    </section> 
+
+  {% endif %} 
 
 {% endblock %} 
