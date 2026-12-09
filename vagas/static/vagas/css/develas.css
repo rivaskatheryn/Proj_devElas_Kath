@@ -4,9 +4,9 @@
 
 :root { 
 
-  --cor-principal: #786a93; 
+  --cor-principal: #4b0202; 
 
-  --cor-destaque: #ba1d93; 
+  --cor-destaque: #66385a; 
 
 } 
 
@@ -36,7 +36,7 @@
 
   border-color: var(--cor-principal); 
 
-  color: #fff; 
+  color: #f5f1f1; 
 
 } 
 
@@ -69,5 +69,29 @@
   font-weight: 700; 
 
   color: var(--cor-destaque); 
+
+} 
+
+.avatar-mentora { 
+
+  width: 3.2rem; 
+
+  height: 3.2rem; 
+
+  border-radius: 50%; 
+
+  background-color: var(--cor-destaque); 
+
+  color: #880e0e; 
+
+  font-weight: 700; 
+
+  display: flex; 
+
+  align-items: center; 
+
+  justify-content: center; 
+
+  flex-shrink: 0; 
 
 } 
